@@ -8,7 +8,7 @@ any/he, i dont mind <img width="95" height="50" src="https://static.wikia.nocook
 
 I may open a strawpage soon, and if I have already by the time this msg is seen, i'll put the link below this msg
 
-*...nothing here yet.*
+[go check out my strawpage!](https://wheeljackies.straw.page)
 
 I might be bisexual... with a preference for woman... <img width="95" height="50" src="https://preview.redd.it/bored-asf-so-i-made-bi-preference-flags-v0-jtcc7i2hgisc1.jpg?width=640&amp;crop=smart&amp;auto=webp&amp;s=af0d6dd3f32391bc1fa4252efbb2dde8161c509d" alt="Bored asf so I made bi preference flags : r/QueerVexillology"/>
 
